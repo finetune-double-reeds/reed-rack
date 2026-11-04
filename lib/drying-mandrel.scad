@@ -5,7 +5,7 @@ function drying_profile(family) =
     assert(family == "oboe" || family == "oboe_english_horn" || family == "bassoon" || family == "custom",
            str("Unknown reed family: ", family))
     // "oboe" is an alias for the combined oboe and English horn profile.
-    family == "bassoon" ? [5.4, 4.0, 14, 12, 24] : [4.8, 4.14, 12, 10, 20];
+    family == "bassoon" ? [5.7, 4.86, 14, 12, 24] : [4.8, 4.14, 12, 10, 20];
 
 function drying_diameter(bottom, tip, height, z) =
     bottom + (tip-bottom)*z/height;

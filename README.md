@@ -19,13 +19,13 @@ The recessed reed rack holds reeds by recessed holes. This type of rack is easy 
 The protruding rack supports finished reeds on short holding pins. Open [protruding-reed-rack.scad](protruding-reed-rack.scad) and choose a `ReedFamily`:
 
 - **`oboe_english_horn` (current default)**: fitting-cone base **4.8**, nominal tip **4.14**, cone length **12 mm**; center spacing 20 mm.
-- `bassoon`: fitting-cone base 5.4, nominal tip 4.0, cone length 14 mm; center spacing 24 mm.
+- `bassoon`: fitting-cone base **5.7**, nominal tip **4.86**, cone length **14 mm**; center spacing 24 mm.
 
 Each pin has a solid, smoothly flared root joining it to the plate. The cross grooves and abrupt stop shoulders have been removed. The fitting cone and root form one continuous profile. The protruding rack uses native OpenSCAD; the recessed rack still requires BOSL2.
 
 ![Solid root detail and complete rack](./assets/protruding-rack-preview.png)
 
-The root is **3 mm high**, with a default base diameter of **10 mm** for oboe/English horn or 12 mm for bassoon. The fitting-cone dimensions above it are preserved. The base diameter is measured at the root's upper edge. Without a flat stop, reeds rest at their natural position on the flare; seating height can differ slightly from the previous model. The 0.3 mm axial lead-in reduces the final flat tip diameter by 0.6 mm, giving **3.54 mm** for the combined profile.
+The root is **3 mm high**, with a default base diameter of **10 mm** for oboe/English horn or 12 mm for bassoon. The fitting-cone dimensions above it are preserved. The base diameter is measured at the root's upper edge. Without a flat stop, reeds rest at their natural position on the flare; seating height can differ slightly from the previous model. The 0.3 mm axial lead-in reduces the final flat tip diameter by 0.6 mm, giving **3.54 mm** for oboe/English horn and **4.26 mm** for bassoon.
 
 The current [oboe/English horn STL](3D_files/mandrel-v2/rack-oboe-english-horn.stl) has an 8×4 layout and measures **160 × 80 × 23 mm**. The [bassoon STL](3D_files/mandrel-v2/rack-bassoon.stl) measures **192 × 96 × 25 mm**. Historical fit geometry is retained inside `fit-tests/`; the main model defines the current root. The [research record](docs/mandrel-research.md) documents sources and the iteration history in Chinese.
 
